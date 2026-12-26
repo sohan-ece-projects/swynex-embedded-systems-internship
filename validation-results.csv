@@ -1,0 +1,4 @@
+test_id,test_case,test_input_or_action,expected_result,observed_result,status,evidence_reference
+T01,Normal input,Use an unchanged copy of the supplied practice-data.csv with its required header and records.,Input file is readable; required columns are present; records can be inspected without changing field names.,,Pending,
+T02,Missing input,Run the check with the input file absent or with a clearly labelled empty test CSV.,The missing/empty input is detected and reported clearly; no success is falsely reported.,,Pending,
+T03,Unsupported sensor category,Use a separate synthetic test copy with one sensor value outside the categories documented in the data dictionary.,The unsupported category is flagged or rejected according to the documented interface rule; the original practice file remains unchanged.,,Pending,
