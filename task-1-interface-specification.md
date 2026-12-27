@@ -3,7 +3,7 @@ Task 01 --- Define Interfaces
 Project: Simulated Sensor Monitor
 Deliverable: Interface Specification
 Input file: practice-data.csv
-Specification status: Initial specification based on the supplied Task Brief, Learning Guide, practice data and data dictionary.
+Specification status: Updated after validation
 1. Purpose and scope
 This document defines the interface for the simulated sensor-monitor project.
 The supplied input is a CSV file containing fictional practice records. The interface in this task is therefore a CSV file-based data interface. This task does not require a physical Arduino connection, GPIO pin assignment, I²C, SPI, UART or Bluetooth interface.
@@ -58,7 +58,7 @@ Test ID           Test case              Input condition   Expected result
 T01               Normal input           A complete record Record is with valid field  accepted by the formats and       defined interface supported         checks category values
 T02               Missing-input case     A required field, Missing input is such as value,  identified and is empty or       reported; it is absent            not silently replaced
 T03               Constraint-violation   sensor contains Unsupported case                   a category not in category is the documented    identified and set               reported
-Important: The table above records expected results and a validation plan only. Fill in the observed result, pass/fail outcome and evidence after actually running each test. Do not mark a test as passed without supporting evidence.
+Important: The table above records expected results and a validation plan only. The validation cases have been executed. The observed results, pass/fail outcomes, and evidence references are recorded in validation-results.csv.
 8. Limitations and open questions
 The supplied files do not specify physical units for value and threshold.
 The supplied files do not define the operational meaning of open, pending, and closed.
@@ -75,6 +75,7 @@ Apply the field definitions and checks documented above.
 Record expected and observed results for each validation case.
 Save readable screenshots or test logs as evidence.
 Include the working files and a short README/report in the public project repository.
-10. Conclusion
+The three validation cases were executed using separate test inputs, and their results were recorded in validation-results.csv with supporting evidence.
+11. Conclusion
 The simulated sensor monitor uses a CSV file-based interface with six documented fields: sample_id, timestamp, sensor, value, threshold, and status. This specification records the field types, observed categories, unit limitations, assumptions, proposed constraints and validation plan. It provides the interface definition required for Task 01 while keeping unspecified details explicitly marked as unknown.
-Document note: This is the initial interface specification. Update the validation results and evidence sections only after executing the tests against the supplied practice data and separate tes
+Document note: This specification was updated after executing the validation tests. The validation outcomes and supporting evidence are recorded separately in validation-results.csv.
