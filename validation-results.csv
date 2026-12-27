@@ -1,4 +1,4 @@
 test_id,test_case,test_input_or_action,expected_result,observed_result,status,evidence_reference
 T01,"Normal Input Validation","Open and inspect practice-data.csv","All required columns and records should be readable, with valid timestamps and numeric values.","The file opens successfully. All six columns and 24 records are visible. Timestamps are consistently formatted.",Passed,practice-data.csv
-T02,"Missing Input Validation","Use practice-data-t02.csv with the value field blank for SAMPLE-0001.","The missing value should be detected and reported.","A blank value is present for SAMPLE-0001 in the test copy.",Pending,practice-data-t02.csv
+T02,"Missing Input Validation","Use practice-data-t02.csv ,"The missing value should be detected and reported.","Python successfully detected the blank value and printed SAMPLE-0001 Missing value detected.",Passed,T02-Missing-value-evidence.png
 T03,"Unsupported Sensor Category","Use a separate synthetic test copy with one unsupported sensor category.","The unsupported sensor category should be detected and reported.",,Pending,
