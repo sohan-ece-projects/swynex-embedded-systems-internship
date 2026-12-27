@@ -1,40 +1,70 @@
-SWYNEX Embedded Systems Internship — Task 1: Define Interfaces
-Project overview
+# SWYNEX Embedded Systems Internship — Task 1: Define Interfaces
+
+## Project Overview
+
 This task defines a CSV file-based interface for a simulated sensor-monitoring dataset. The supplied practice data is fictional and is used only for learning and validation.
-Interface
-The input is practice-data.csv. The interface uses these six fields:
-sample_id
-timestamp
-sensor
-value
-threshold
-status
-The field names must be preserved. The supplied data dictionary should be treated as the reference for field meaning and units. Do not assume a physical unit where the source does not specify one.
-Repository contents
-Recommended structure:
-swynex-embedded-systems-internship/
-└── Task-1-Define-Interfaces/
-    ├── interface-specification.md
-    ├── README.md
-    ├── validation-results.csv
-    ├── practice-data.csv
-    └── data-dictionary.csv
-Keep the supplied input files unchanged. If you create modified or synthetic test inputs, label them clearly and keep them separate from the original files.
-How to review and reproduce the work
-Open interface-specification.md.
-Review practice-data.csv and data-dictionary.csv.
-Check that the CSV header contains the six required field names.
-Review the validation cases in validation-results.csv.
-Execute each case using a separate copy or clearly labelled test input.
-Record the actual observed result and add evidence (for example, a screenshot or a short log).
-Mark a test as Passed only when the observed result matches the expected result and evidence is available.
-Validation status
-Validation is pending until the tests have been executed and their observed results and evidence have been recorded. The test cases in the CSV are planned checks, not claims that the tests have passed.
-Assumptions and limitations
-The dataset is synthetic practice data, not live sensor telemetry.
-The CSV file is the interface; this task does not require physical sensor wiring.
-Do not infer units for value or threshold unless the supplied data dictionary explicitly defines them.
-Do not assign undocumented meanings to status values.
-This task documents the interface and its checks; it does not claim a production-ready monitoring system.
-Evidence
-Add readable screenshots or logs for each executed validation case. Do not include credentials, personal information, or unrelated private data.
+
+## Interface
+
+The input file is `practice-data.csv`.
+
+The interface uses these six fields:
+
+- `sample_id`
+- `timestamp`
+- `sensor`
+- `value`
+- `threshold`
+- `status`
+
+The field names must be preserved. The supplied data dictionary is the reference for field meanings and units. Do not assume a physical unit where the source does not specify one.
+
+## Repository Contents
+
+The repository contains:
+
+- `task1-interface-specification.md`
+- `README.md`
+- `validation-results.csv`
+- `practice-data.csv`
+- `data-dictionary.csv`
+- `validation-template.csv`
+- `practice-data-t02.csv`
+- `practice-data-t03.csv`
+- `T02-missing-value-evidence.png`
+- `T03-validation-evidence.png`
+
+The original input files are kept unchanged. Modified test inputs are stored separately and clearly labelled.
+
+## How to Review and Reproduce the Work
+
+1. Open `task1-interface-specification.md`.
+2. Review `practice-data.csv` and `data-dictionary.csv`.
+3. Check that the CSV header contains all six required field names.
+4. Review the validation cases in `validation-results.csv`.
+5. Execute each case using a separate test input.
+6. Record the observed result and attach evidence.
+
+## Validation Results
+
+Three validation cases were executed:
+
+| Test ID | Test Case | Status |
+|---|---|---|
+| T01 | Normal Input Validation | Passed |
+| T02 | Missing Input Validation | Passed |
+| T03 | Unsupported Sensor Category | Passed |
+
+Evidence screenshots are included in the repository.
+
+## Assumptions and Limitations
+
+- The dataset is synthetic practice data, not live sensor telemetry.
+- The CSV file is the interface; physical sensor wiring is not required.
+- Do not infer units for `value` or `threshold` unless the supplied data dictionary explicitly defines them.
+- Do not assign undocumented meanings to status values.
+- This task documents the interface and its validation checks; it does not claim to be a production-ready monitoring system.
+
+## Evidence
+
+Readable screenshots are provided for the executed validation cases. No credentials, personal information, or unrelated private data are included.
