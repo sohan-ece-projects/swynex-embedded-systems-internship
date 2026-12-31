@@ -83,10 +83,14 @@ The simulator detected a non-numeric value and raised a ValueError.
 The simulator generates `simulated-output.csv`, containing the original sensor records and the additional `simulated_state` column.
 
 ## 10. Evidence
+Validation and simulator execution screenshots are available in the `Task-02-Simulate-Firmware` directory.
 
-Validation evidence for normal input, missing values and invalid values is provided in the `evidence` folder.
-
----
+- `test-T01.png` – Normal input validation
+- `test-T02.png` – Missing value validation
+- `test-T03.png` – Invalid value validation
+- `simulator-1.py.JPG` – Simulator execution evidence
+- `simulator-missing-test.py.JPG` – Missing value test evidence
+- `simulator-invalid-test.py.JPG` – Invalid value test evidence
 
 **Project:** SWYNEX Embedded Systems Internship  
 **Task:** Task 02 – Simulate Firmware  
