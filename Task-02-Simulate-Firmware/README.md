@@ -21,7 +21,7 @@ This project implements simulated sensor reading and threshold-based state detec
 1. Open Google Colab.
 2. Upload the input CSV file and the Python simulator file.
 3. Ensure that the input filename is `practice-data-1.csv`.
-4. Execute `simulator-1.py`.
+4. Execute `simulator (1).py`.
 5. The program reads the input data, performs threshold comparison and generates `simulated-output.csv`.
 
 ## 5. Simulation Logic
